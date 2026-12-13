@@ -1,5 +1,3 @@
-### Check out how amazing I am
-
 <div>
   <img align="top" src="/profile/stats.svg" alt="GitHub stats" />
   <img align="top" src="/profile/top-langs.svg" alt="Top languages" />
